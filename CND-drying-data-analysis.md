@@ -7,6 +7,7 @@ The path to the preprocessed data files is defined with 'os.path.realpath()'. Th
 The data from the data files is then imported and appended to the 'data' array, skipping the header row. 
 
 ### Data analysis
+
 # Plotting the data in Kratky plots
 The intensity data in the data array is first recalculated for plotting, meaning it is multiplied by *q²*. When this is plotted, we get the Kratky plot.
 
