@@ -33,6 +33,11 @@ Similarly, the transmitance is read from the file and plotted against time.
 The plot settings are defined (labels, titles, ...) and the plots saved as image files.4
 
 # Output
+### Figure 1: Kratky plot of the data.
 ![cnf_drying_saxs](https://github.com/tkalac/X-ray-course-scripts/assets/47610781/dbab2e10-4620-453d-9ff9-98a25c39babe)
+
+### Figure 2: Kratky plot of the data, with fit and peak positions.
 ![cnf_drying_saxs_model](https://github.com/tkalac/X-ray-course-scripts/assets/47610781/3db5a986-996d-405a-a5cd-284f17e99b1e)
+
+### Figure 3: Bragg distance (from peak position) and transmittance vs. time.
 ![cnf_drying_interfibrilar_distance](https://github.com/tkalac/X-ray-course-scripts/assets/47610781/c0444283-0a4d-4b2b-911f-1e59e630189d)
