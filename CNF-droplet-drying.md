@@ -23,11 +23,8 @@ The data is then plotted into `fig1` and `fig2`, identically.
 ### Limits for the fitting interval
 An interval is first defined for fitting the curves, according to visual inspection of the peak positions on the graphs (`fit_limit_low` and `fit_limit_high`).
 
-### Initialize of array for the peaks
-The array for peaks is initialized.
-
 ### Curve fitting, peak finding and plotting the models
-The curves get fitted in a `for` loop. First, `signal.savgol_filter()` is used to smooth the curve and retrieve the peak. The smoothed curve and peak are plotted onto `fig2`. Then, the peak index is appended to `peaks`, which is converted to integer type for indexing purposes.
+The array for peaks is initialized. The curves get fitted in a `for` loop. First, `signal.savgol_filter()` is used to smooth the curve and retrieve the peak. The smoothed curve and peak are plotted onto `fig2`. Then, the peak index is appended to `peaks`, which is converted to integer type for indexing purposes.
 
 ## Time plots
 ### Bragg distance vs. time
