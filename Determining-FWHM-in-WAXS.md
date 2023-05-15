@@ -9,12 +9,12 @@ The background is then subtracted and the normalized scatterng data overwrites t
 For the peak fitting, the `signal.savgol_filter()` function is used to obtain a smoothened function, to reduce noise on the peak. This helps in getting a single value in the next step, where the `signal.find_peaks()` is used, to determine the position of the peak. Since we are searching for just the highest peak, the height cutoff can be set to 0.9 times the intensity maximum.
 
 ### Determining the FWHM
-Next, `signal.peak_widths()` is used to determine the full width at half maximum (FWHM), by setting the `rel_height` parameter to 0.5. The returned indicies are rounded and used to obtain the values of *q* at half maximum.
+The function `signal.peak_widths()` is used to first determine the height of the baseline by varying `baseline_height` and visually inspecting if the baseline is where is should be. Then, the FWHM is determined by setting `rel_height` to `0.5*baseline_height`. The returned indices are rounded and used to obtain the values of *q* at half maximum.
 
 ## Output
-The position and FWHM are output on the console.
+The peak position and FWHM are output on the console.
 
 ## Graphs
-Matplotlib is used for plotting. The background-subtracted scattering data is plotted in black. The Peak is marked with the red cross. The position of the FWHM is indicated by the red line, and its value is drawn in red text.
+Matplotlib is used for plotting. The background-subtracted scattering data is plotted in black. The Peak is marked with the red cross. The position of the FWHM is indicated by the red line, and its value is drawn in red text. The baseline is plotted in green.
 
 The graph is exported to *AuNP_graph.png*.
