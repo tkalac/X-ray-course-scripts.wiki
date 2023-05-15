@@ -1,3 +1,10 @@
+# Task
+The data was obtained by measuring the SAXS intensity of a cellulose nanofibril (CNF) hydrogel droplet, which was adhered to a piece of adhesive tape. The data was collected at 3 minute intervals, starting 20 minutes after the drop was positioned onto the tape.
+
+![CNF_drying](https://github.com/tkalac/X-ray-course-scripts/assets/47610781/11fa3e2d-cbaf-4731-80f4-988bab6eb23d)
+
+# Data analysis
+
 ## Plot init.
 The style parameters are set and the three plots are initialized.
 
