@@ -1,7 +1,7 @@
-# Plot init.
+## Plot init.
 The style parameters are set and the three plots are initialized.
 
-# Data import
+## Data import
 The path to the preprocessed data files is defined with `os.path.realpath()`. The files are then counted (`num_files`). The file names are recorded into `data_file_names`, converted into integers, and added to the `time`, which will be later used to create the time plots.
 
 The data from the data files is then imported and appended to the `data` array, skipping the header row. 
