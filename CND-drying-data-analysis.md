@@ -22,8 +22,8 @@ The array for peaks is initialized.
 ### Curve fitting, peak finding and plotting the models
 The curves get fitted in a 'for' loop. First, 'signal.savgol_filter()' is used to smooth the curve and retrieve the peak. The smoothed curve and peak are plotted onto 'fig2'. Then, the peak index is appended to 'peaks', which is converted to integer type for indexing purposes.
 
-### Time plots
-## Bragg distance vs. time
+## Time plots
+### Bragg distance vs. time
 To plot the Bragg distances, the peak positions first have to be converted to Bragg distances according to the Bragg formula, and plotted as a scatter plot. A polynomial regression curve is generated and plotted over the points.
 
 ### Transmittance vs. time
